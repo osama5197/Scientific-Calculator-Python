@@ -57,3 +57,16 @@ GitHub: https://github.com/osama5197
 ---
 
 *Developed as a Python programming project.*
+
+
+
+## Application Screenshots
+
+### Scientific Calculator Interface
+
+![Calculator Screenshot](Screenshot%202026-12-19%20190552.png)
+
+### Calculator in Action
+
+![Calculator Screenshot 2](Screenshot%202026-12-19%20192233.png)
+
