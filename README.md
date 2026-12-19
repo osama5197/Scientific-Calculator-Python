@@ -70,3 +70,6 @@ GitHub: https://github.com/osama5197
 
 ![Calculator Screenshot 2](Screenshot%202026-12-19%20192233.png)
 
+### Calculator Interface - Screenshot 3
+
+![Calculator Screenshot 3](Screenshot%202026-12-19%20193015.png) 
